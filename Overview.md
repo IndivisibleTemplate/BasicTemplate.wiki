@@ -4,7 +4,7 @@ The Basic Template should be simple enough that any chapter can get up and runni
 
 **How it works**
 
-_For details, see [the full documentation](http://indivisibletemplate.com/documentation/)
+_For details, see [the full documentation](http://indivisibletemplate.com/documentation/)_
 
 1. Users create a GitHub account
 1. Users fork [basic template](https://github.com/IndivisibleTemplate/BasicTemplate)
