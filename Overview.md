@@ -12,8 +12,7 @@ Outline of setting up an Indivisible Template website:
 
 1. Users create a GitHub account
 1. Users fork [basic template](https://github.com/IndivisibleTemplate/BasicTemplate)
-1. Users turn fork into GitHub Pages-compatible repo 
-1. Users connect to their domain
+1. Users connect to their fork to their domain name
 1. Users create Sitleaf account
 1. Users connect their GitHub fork to Siteleaf CMS
 1. Users start using the website
