@@ -1,6 +1,6 @@
 # Intro
 
-Here is an example of a local chapter using Indivisible Template (IT): [IindivisibleColusa.com](http://indivisiblecolusa.com/)
+Here is an example of a local chapter using Indivisible Template (IT): [IndivisibleColusa.com](http://indivisiblecolusa.com/)
 
 Here is what the admin for that site said about IT, 
 
