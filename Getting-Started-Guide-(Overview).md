@@ -10,7 +10,9 @@ Here is what the admin for that site said about IT,
 
 # What is the template? 
 
-The Indivisible Template is an open source website creation tool aimed specifically at Indivisible Guide (IG) chapters. The template was built as a better, faster alternative to Facebook Groups or generic blogs that many IG chapters use today. The idea came after researching what those chapters were using and interviewing small chapters about what worked and didn’t work about their current web presence and what they wanted. 
+Indivisible Template helps small Indivisible Guide chapters be more effective in their civic action and attract more members. It does so by giving local chapters a well designed and easy to use website with good defaults. In practice it is a better, faster, and more approachable alternative to Facebook Groups or generic blogs that many IG chapters use today.
+
+Or, in other words, Indivisible Template is an open source website creation tool aimed specifically at Indivisible Guide (IG) chapters. 
 
 # The template includes:
 
